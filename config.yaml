@@ -1,0 +1,11 @@
+
+# Configuration for the Hand Controller script (gemini.py)
+
+window_name: "Hand Controller"
+cam_id: 0
+cooldown: 1.5
+detection_confidence: 0.8
+
+# Path to the ydotool socket.
+# On NixOS/Niri, this is typically "/run/ydotoold/socket"
+ydotool_socket: "/run/ydotoold/socket"

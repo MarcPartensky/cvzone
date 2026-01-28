@@ -3,3 +3,4 @@ mediapipe==0.10.9
 numpy
 protobuf<4.0.0
 screeninfo
+pyyaml

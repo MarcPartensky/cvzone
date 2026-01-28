@@ -8,6 +8,7 @@ dependencies = [
     "numpy",
     "protobuf<4.0.0",  # <-- C'est lui qui manquait !
     "screeninfo",
+    "pyyaml"
     # "evdev-binary",
     # "pynput",
 ]
