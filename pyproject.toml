@@ -1,0 +1,17 @@
+[project]
+name = "cvzone"
+version = "1.6.0"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "opencv-python",
+    "mediapipe==0.10.9",
+    "numpy",
+    "protobuf<4.0.0",  # <-- C'est lui qui manquait !
+    "screeninfo",
+    # "evdev-binary",
+    # "pynput",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
